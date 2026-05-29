@@ -40,7 +40,7 @@ To get involved with InnerSource Commons Africa, you can:
 - **Check the Code of Conduct:** Review our [Code of Conduct](https://innersourcecommons.org/about/codeofconduct/) to ensure a positive and welcoming environment for everyone. 📜  
 
 - **Explore the Roadmap:**  
-  👉 [View the 2026 Roadmap](https://github.com/InnerSourceCommons/africa/blob/main/doc/community-calls/resources/2026_RoadMap.md)  
+  👉 [View the 2026 Roadmap](https://github.com/InnerSourceCommons/africa/blob/main/doc/community-calls/resources/2026_Roadmao_Draft.md)  
   This outlines current priorities and areas where you can contribute. 🗺️  
 
 - **Start Contributing:**  
